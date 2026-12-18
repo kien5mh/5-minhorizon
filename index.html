@@ -42,6 +42,7 @@ a{color:var(--accent);text-underline-offset:3px}
 table{border-collapse:collapse;width:100%;min-width:480px;background:var(--surface);border:1px solid var(--line)}
 th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);font-size:15px}
 th{background:var(--bg);font-weight:600}
+.player.hero{padding:0}
 .src{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.src button{font:inherit;font-size:14px;cursor:pointer;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 16px}.src button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}.src button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.player{aspect-ratio:16/9;background:var(--surface);border:1px solid var(--line);border-radius:8px;display:grid;place-items:center;overflow:hidden;margin-top:12px;color:var(--mute);font-size:15px;text-align:center;padding:12px}.player iframe{width:100%;height:100%;border:0;display:block}
 .note{color:var(--mute);font-size:15px;margin-top:14px}
 @media(max-width:640px){.cols{grid-template-columns:1fr}.loop{grid-template-columns:1fr 1fr}.loop div:nth-child(2){border-right:0}.loop div:nth-child(-n+2){border-bottom:1px solid var(--line)}.stops button{font-size:11px}}
@@ -50,7 +51,7 @@ th{background:var(--bg);font-weight:600}
 <body>
 <main>
 <h1>From B2 to fluent speaking and writing in six months</h1>
-<p class="lead">Five minutes a day keeps the habit. Real clips from BBC Learning English and Shadowing for Dummies supply the material for speaking and writing.</p>
+<p class="lead">Five minutes a day keeps the habit. Real clips from BBC Learning English and Shadowing for Dummies supply the material for speaking.</p>
 
 <h2>Your six months</h2>
 <div class="stops" role="tablist" id="tabs"></div>
@@ -59,11 +60,11 @@ th{background:var(--bg);font-weight:600}
 <h2>Watch and shadow</h2>
 <p>Pick a source, press play, and use the playlist button inside the player to choose a clip. If a video will not play here, use the links under Sources.</p>
 <div class="src" id="src">
+<button type="button" data-k="intro" aria-pressed="true">Introduction</button>
 <button type="button" data-k="sd" aria-pressed="false">Shadowing for Dummies</button>
 <button type="button" data-k="bbc" aria-pressed="false">BBC Learning English</button>
-<button type="button" data-k="ft" aria-pressed="false">Featured video</button>
 </div>
-<div class="player" id="player">Choose a source above to start.</div>
+<div class="player hero" id="player"><iframe src="https://www.youtube-nocookie.com/embed/k1g6vak0Xfk?start=330&rel=0&playsinline=1" title="Introduction" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 
 <h2>Daily five minutes</h2>
 <div class="loop">
@@ -86,9 +87,8 @@ th{background:var(--bg);font-weight:600}
 
 <h2>Sources</h2>
 <ul>
-<li><a href="https://www.youtube.com/@Shadowingfordummies" target="_blank" rel="noopener">Shadowing for Dummies</a>: short clips of public figures, interviews and professional speech for pronunciation and rhythm.</li>
-<li><a href="https://www.youtube.com/@bbclearningenglish" target="_blank" rel="noopener">BBC Learning English</a>: weekly lessons on vocabulary, grammar, idioms, phrasal verbs and 6 Minute English discussions.</li>
-<li><a href="https://www.youtube.com/watch?v=K4wKeyDpyk8" target="_blank" rel="noopener">Featured video</a>: an extra clip chosen by the editor.</li>
+<li><a href="https://www.youtube.com/@Shadowingfordummies/videos" target="_blank" rel="noopener">Shadowing for Dummies</a>: short clips of public figures, interviews and professional speech for pronunciation and rhythm.</li>
+<li><a href="https://www.youtube.com/@bbclearningenglish/videos" target="_blank" rel="noopener">BBC Learning English</a>: weekly lessons on vocabulary, grammar, idioms, phrasal verbs and 6 Minute English discussions.</li>
 </ul>
 </main>
 <script>
@@ -122,8 +122,8 @@ function show(i){
 M.forEach((d,i)=>{const b=document.createElement("button");b.setAttribute("role","tab");b.textContent="Month "+(i+1);b.onclick=()=>show(i);tabs.appendChild(b)});
 show(0);
 const E="https://www.youtube-nocookie.com/embed/",Q="?autoplay=1&rel=0&playsinline=1";
-const P={sd:E+"videoseries?list=UU6WOeD2r3k0DzSWn4CKhNYg&autoplay=1&rel=0&playsinline=1",bbc:E+"videoseries?list=UUHaHD477h-FeBbVh9Sh7syA&autoplay=1&rel=0&playsinline=1",ft:E+"K4wKeyDpyk8"+Q};
-const T={sd:"Shadowing for Dummies",bbc:"BBC Learning English",ft:"Featured video"};
+const P={intro:E+"k1g6vak0Xfk?start=330&rel=0&playsinline=1&autoplay=1",sd:E+"videoseries?list=UU6WOeD2r3k0DzSWn4CKhNYg&autoplay=1&rel=0&playsinline=1",bbc:E+"videoseries?list=UUHaHD477h-FeBbVh9Sh7syA&autoplay=1&rel=0&playsinline=1"};
+const T={intro:"Introduction",sd:"Shadowing for Dummies",bbc:"BBC Learning English"};
 const src=document.getElementById("src"),pl=document.getElementById("player");
 src.onclick=e=>{const b=e.target.closest("button");if(!b)return;const k=b.dataset.k;
  [...src.children].forEach(x=>x.setAttribute("aria-pressed",x===b));
