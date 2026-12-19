@@ -1,133 +1,138 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
+<html lang="vi"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>5-min Horizon English: a 6-month path from B2 to fluent speaking and writing</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@500;700&display=swap">
+<meta name="theme-color" content="#0f5c4d">
+<meta name="description" content="5 phút cập nhật tin tức tài chính - kinh doanh - công nghệ và chính sách toàn cầu">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="5-min Horizon">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>5-min Horizon</title>
 <style>
-:root{--bg:#f6f8f9;--surface:#fff;--ink:#14283a;--mute:#5a6e7e;--line:#d3dde4;--accent:#1f7a8c;--sun:#c98a00;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1c27;--surface:#172836;--ink:#e6eef3;--mute:#9bb0bf;--line:#2d4252;--accent:#5bc0d3;--sun:#f0b94a}}
-:root[data-theme="dark"]{--bg:#0f1c27;--surface:#172836;--ink:#e6eef3;--mute:#9bb0bf;--line:#2d4252;--accent:#5bc0d3;--sun:#f0b94a}
+:root{--bg:#f6f5f1;--card:#fff;--tx:#1d1d1b;--mut:#6b6a64;--ln:#e3e1d9;--ac:#0f5c4d;--up:#0f7a4a;--dn:#b3261e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151513;--card:#1f1f1c;--tx:#ecebe5;--mut:#9a988f;--ln:#34332e;--ac:#5fc2ab;--up:#4cc58a;--dn:#ff7b72}}
+:root[data-theme="dark"]{--bg:#151513;--card:#1f1f1c;--tx:#ecebe5;--mut:#9a988f;--ln:#34332e;--ac:#5fc2ab;--up:#4cc58a;--dn:#ff7b72}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 Inter,system-ui,sans-serif}
-main{max-width:780px;margin:0 auto;padding:0 20px 64px}
-h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.2;margin:0}
-h1{font-size:clamp(32px,6vw,48px);padding-top:56px;max-width:16ch}
-h2{font-size:24px;margin:52px 0 10px}
-h3{font-size:20px;margin-bottom:6px}
-p{margin:0 0 12px;max-width:60ch}
-.lead{color:var(--mute);font-size:18px;margin-top:16px}
-.stops{display:grid;grid-template-columns:repeat(6,1fr);position:relative;margin-top:36px;padding-top:6px}
-.stops::before{content:"";position:absolute;left:8%;right:8%;top:13px;height:1px;background:var(--line)}
-.stops button{all:unset;cursor:pointer;text-align:center;color:var(--mute);font-size:13px;line-height:1.3;position:relative}
-.stops button::before{content:"";display:block;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--line);margin:0 auto 8px}
-.stops button[aria-selected="true"]{color:var(--accent);font-weight:600}
-.stops button[aria-selected="true"]::before{background:var(--sun);border-color:var(--sun)}
-.stops button:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:6px}
-.panel{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:24px;margin-top:20px}
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:16px 0}
-h4{margin:0 0 6px;font-size:15px}
-ul{margin:0;padding-left:18px}li{margin-bottom:6px}
-a{color:var(--accent);text-underline-offset:3px}
-.mat{border-top:1px solid var(--line);padding-top:14px;margin-top:6px}
-.ms{border-left:3px solid var(--sun);padding-left:14px;margin-top:16px}
-.loop{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:8px;background:var(--surface);overflow:hidden;margin-top:12px}
-.loop div{padding:14px 16px;border-right:1px solid var(--line);font-size:15px}
-.loop div:last-child{border-right:0}
-.loop strong{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:22px;color:var(--accent)}
-.tbl{overflow-x:auto;margin-top:12px}
-table{border-collapse:collapse;width:100%;min-width:480px;background:var(--surface);border:1px solid var(--line)}
-th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);font-size:15px}
-th{background:var(--bg);font-weight:600}
-.player.hero{padding:0}
-.src{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.src button{font:inherit;font-size:14px;cursor:pointer;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 16px}.src button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);font-weight:600}.src button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.player{aspect-ratio:16/9;background:var(--surface);border:1px solid var(--line);border-radius:8px;display:grid;place-items:center;overflow:hidden;margin-top:12px;color:var(--mute);font-size:15px;text-align:center;padding:12px}.player iframe{width:100%;height:100%;border:0;display:block}
-.note{color:var(--mute);font-size:15px;margin-top:14px}
-@media(max-width:640px){.cols{grid-template-columns:1fr}.loop{grid-template-columns:1fr 1fr}.loop div:nth-child(2){border-right:0}.loop div:nth-child(-n+2){border-bottom:1px solid var(--line)}.stops button{font-size:11px}}
-</style>
-</head>
-<body>
-<main>
-<h1>From B2 to fluent speaking and writing in six months</h1>
-<p class="lead">Five minutes a day keeps the habit. Real clips from BBC Learning English and Shadowing for Dummies supply the material for speaking.</p>
+body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 Georgia,"Times New Roman",serif;-webkit-text-size-adjust:100%}
+main{max-width:720px;margin:0 auto;padding:16px 16px 48px}
+h1{font-size:38px;line-height:1.1;letter-spacing:-.02em;margin:0}h2{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ac);margin:28px 0 10px;font-family:system-ui,sans-serif}
+.sub{color:var(--mut);font:13px system-ui,sans-serif;margin-top:4px}
+.grid{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin:0 -16px;padding-left:16px;padding-right:16px;-webkit-overflow-scrolling:touch}.grid .k{flex:0 0 158px;scroll-snap-align:start}
+.k{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;font-family:system-ui,sans-serif}
+.k b{display:block;font-size:12px;color:var(--mut);font-weight:500}.k .v{font-size:21px;font-weight:600;margin:2px 0}.k small{color:var(--mut);font-size:12px}
+.up{color:var(--up)}.dn{color:var(--dn)}
+.tabs{display:flex;gap:6px;margin-bottom:10px;font-family:system-ui,sans-serif}
+.tabs button{border:1px solid var(--ln);background:var(--card);color:var(--tx);padding:10px 6px;border-radius:99px;cursor:pointer;font-size:14px;flex:1}
+.tabs button.on{background:var(--ac);color:var(--bg);border-color:var(--ac)}
+.item{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px 14px;margin-bottom:8px}
+.item h3{font-size:17px;line-height:1.35;margin:0 0 4px}.item p{margin:6px 0 0;color:var(--mut);font-size:15px}.item.c{cursor:pointer}.item.c h3{padding-right:22px;position:relative}.item.c h3::after{content:"+";position:absolute;right:0;top:0;font:20px/1.2 system-ui,sans-serif;color:var(--ac)}.item.c.open h3::after{content:"\2212"}.item.c:not(.open) p,.item.c:not(.open) .src{display:none}.sub2{font:600 15px system-ui,sans-serif;margin:18px 0 8px;color:var(--ac)}.sum h4{font:600 15px system-ui,sans-serif;margin:16px 0 4px}.sum p{margin:4px 0;font-size:16px}.inst{display:flex;gap:8px;margin-top:14px;font-family:system-ui,sans-serif}.inst[hidden],.ins-help[hidden]{display:none}.inst button{flex:1;border:0;background:var(--ac);color:var(--bg);padding:12px 8px;border-radius:10px;font-size:15px;font-weight:600;cursor:pointer;font-family:system-ui,sans-serif}.ins-help{margin-top:10px;background:var(--card);border:1px solid var(--ln);border-left:4px solid var(--ac);border-radius:10px;padding:12px 14px;font:15px/1.5 system-ui,sans-serif}.ins-help ol{margin:6px 0 0;padding-left:20px}.ins-help .x{float:right;cursor:pointer;color:var(--mut);padding:0 4px}.hint{font:12px system-ui,sans-serif;color:var(--mut);margin:0 0 8px}.sum{background:var(--card);border:1px solid var(--ln);border-left:4px solid var(--ac);border-radius:10px;padding:12px 14px;margin-top:16px}.sum b{display:block;font:12px system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--ac);margin-bottom:6px}.sum ul{margin:0;padding-left:18px}.sum li{margin:4px 0;font-size:16px}
+.tag{display:inline-block;font:11px system-ui,sans-serif;border:1px solid var(--ln);border-radius:99px;padding:1px 8px;margin-right:6px;color:var(--mut)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.ev{display:flex;gap:12px;background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:10px 14px;margin-bottom:8px;font-family:system-ui,sans-serif;font-size:14px}
+.ev .d{min-width:54px;font-weight:700;color:var(--ac)}
+.src{display:inline-block;margin-top:6px;font:12px system-ui,sans-serif;color:var(--ac);text-decoration:none}.src:hover{text-decoration:underline}.cm{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:14px;font-family:system-ui,sans-serif}.cm textarea{width:100%;box-sizing:border-box;min-height:120px;border:1px solid var(--ln);border-radius:8px;padding:10px;background:var(--bg);color:var(--tx);font:15px/1.55 Georgia,serif;resize:vertical}.cm .row{display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap}.cm button{border:1px solid var(--ln);background:var(--card);color:var(--tx);padding:6px 14px;border-radius:99px;cursor:pointer;font-size:13px}.cm button.pri{background:var(--ac);color:var(--bg);border-color:var(--ac)}.cm .st{color:var(--mut);font-size:12px}.ent{border-top:1px solid var(--ln);padding:10px 0;white-space:pre-wrap;font-family:Georgia,serif}.ent b{display:block;font:12px system-ui,sans-serif;color:var(--ac);margin-bottom:2px}.ent i{font:12px system-ui,sans-serif;color:var(--mut);cursor:pointer;font-style:normal;margin-left:10px}.note{font:12px system-ui,sans-serif;color:var(--mut);margin-top:24px;border-top:1px solid var(--ln);padding-top:12px}
+</style></head><body><main>
+<div style="display:flex;align-items:center;gap:12px"><svg width="52" height="52" viewBox="0 0 512 512" aria-hidden="true" style="flex:none"><rect width="512" height="512" rx="112" fill="#0f5c4d"/><g stroke="#f2b441" stroke-width="16" stroke-linecap="round"><line x1="358.4" y1="302.6" x2="402.8" y2="290.7"/><line x1="320.5" y1="245.9" x2="348.5" y2="209.4"/><line x1="256" y1="224" x2="256" y2="178"/><line x1="191.5" y1="245.9" x2="163.5" y2="209.4"/><line x1="153.6" y1="302.6" x2="109.2" y2="290.7"/></g><path d="M178 330A78 78 0 0 1 334 330Z" fill="#f2b441"/><line x1="120" y1="350" x2="392" y2="350" stroke="#f6f5f1" stroke-width="14" stroke-linecap="round"/></svg><h1>5-min Horizon</h1></div>
+<div class="sub" style="font-size:14px">5 phút cập nhật tin tức tài chính - kinh doanh - công nghệ và chính sách toàn cầu</div>
+<div class="sub" style="font-size:12px;margin-top:2px;font-style:italic">Cập nhật 19/12/2026, 12:08 (GMT+7)</div>
+<div class="inst" id="inst"><button type="button" id="b-ios">Cài đặt trên iPhone</button><button type="button" id="b-and">Cài đặt trên Android</button></div>
+<div class="ins-help" id="ins-help" hidden></div>
 
-<h2>Your six months</h2>
-<div class="stops" role="tablist" id="tabs"></div>
-<div class="panel" id="panel" role="tabpanel" aria-live="polite"></div>
+<div class="sum"><b>Đọc nhanh trong 60 giây</b><ul>
+<li>Tuần của các ngân hàng trung ương: Fed tăng lãi suất 25 điểm cơ bản lên 4,00–4,25% (9/12) và dự báo thêm ít nhất hai lần tăng trong năm 2027; ECB tăng lên 2,75% (17/12); BoJ tăng lên 1,50% (18/12); BoE giữ 4% với tỷ lệ phiếu 5–4.</li>
+<li>Phố Wall bật mạnh: S&amp;P 500 tăng 1,5% lên 7.301,33 điểm ngày 18/12, hoàn tất ba phiên tăng tốt nhất kể từ tháng 4/2025 nhờ cổ phiếu AI hồi phục (Nvidia tăng 11,9% hôm 17/12).</li>
+<li>Lợi suất trái phiếu Mỹ 10 năm quanh 4,99%, chỉ số USD khoảng 106,28 trên đà chuỗi tuần tăng dài nhất hơn ba năm, vàng giao ngay lùi về khoảng 3.648 USD/ounce (số liệu giữa phiên 18/12).</li>
+<li>Dầu Brent quanh 89,85 USD/thùng sau khi Iran tấn công ít nhất tám tàu chở dầu trong 24 giờ; ở Việt Nam, số liệu chính thức mới nhất xác nhận được là kỳ điều hành 10/12 với xăng E5 RON92 không quá 17.928 đồng/lít (kỳ 17/12 chưa xác nhận).</li>
+<li>Việt Nam và Mỹ ký tuyên bố chung kết thúc đàm phán thương mại ngày 14/12: Việt Nam xóa thuế với gần như toàn bộ hàng Mỹ, còn mức thuế cuối cùng Mỹ áp lên hàng Việt vẫn chưa được công bố.</li>
+</ul></div>
 
-<h2>Watch and shadow</h2>
-<p>Pick a source, press play, and use the playlist button inside the player to choose a clip. If a video will not play here, use the links under Sources.</p>
-<div class="src" id="src">
-<button type="button" data-k="intro" aria-pressed="true">Introduction</button>
-<button type="button" data-k="sd" aria-pressed="false">Shadowing for Dummies</button>
-<button type="button" data-k="bbc" aria-pressed="false">BBC Learning English</button>
-</div>
-<div class="player hero" id="player"><iframe src="https://www.youtube-nocookie.com/embed/k1g6vak0Xfk?start=330&rel=0&playsinline=1" title="Introduction" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-
-<h2>Daily five minutes</h2>
-<div class="loop">
-<div><strong>1 min</strong>Watch or listen to one short clip.</div>
-<div><strong>1 min</strong>Save 3 phrases, not single words.</div>
-<div><strong>2 min</strong>Record yourself retelling it.</div>
-<div><strong>1 min</strong>Write 2 sentences with your opinion.</div>
+<h2>Thị trường Việt Nam</h2>
+<div class="grid">
+<div class="k"><b>VN-Index (phiên 18/12)</b><span class="v">Chưa có</span><small>Chưa lấy được số liệu HOSE (chưa xác nhận từ nguồn chính thức)</small></div>
+<div class="k"><b>Vàng miếng SJC</b><span class="v">Chưa có</span><small>Chưa lấy được bảng giá niêm yết của SJC (chưa xác nhận từ nguồn chính thức)</small></div>
+<div class="k"><b>Vàng nhẫn SJC 99,99</b><span class="v">Chưa có</span><small>Chưa lấy được bảng giá niêm yết của SJC (chưa xác nhận từ nguồn chính thức)</small></div>
+<div class="k"><b>Xăng E5 RON92 (kỳ 10/12)</b><span class="v">17.928</span><small class="up">đồng/lít, giá tối đa, +84 so với kỳ trước (Bộ Công Thương). Kỳ 17/12 chưa xác nhận từ nguồn chính thức</small></div>
+<div class="k"><b>Xăng E10 RON95-III (kỳ 10/12)</b><span class="v">18.733</span><small class="up">đồng/lít, giá tối đa, +151 so với kỳ trước (Bộ Công Thương). Kỳ 17/12 chưa xác nhận từ nguồn chính thức</small></div>
+<div class="k"><b>Dầu diesel 0,05S (kỳ 10/12)</b><span class="v">23.805</span><small class="dn">đồng/lít, giá tối đa, −982 so với kỳ trước (Bộ Công Thương). Kỳ 17/12 chưa xác nhận từ nguồn chính thức</small></div>
 </div>
 
-<h2>Weekly rhythm</h2>
-<div class="tbl"><table>
-<tr><th>Activity</th><th>Time</th></tr>
-<tr><td>Daily five-minute loop</td><td>5 min × 7</td></tr>
-<tr><td>Shadowing one clip, then record</td><td>20 min × 3</td></tr>
-<tr><td>Speaking with a tutor or partner</td><td>45 min × 3</td></tr>
-<tr><td>One written piece, corrected and rewritten</td><td>60 min × 1</td></tr>
-<tr><td>Review your error log</td><td>20 min × 1</td></tr>
-</table></div>
-<p class="note">That is about 6–8 hours a week. Five minutes a day builds the habit, but on its own it will not take you to fluency.</p>
+<h2>Thị trường thế giới</h2>
+<div class="grid">
+<div class="k"><b>S&amp;P 500 (đóng cửa 18/12)</b><span class="v">7.301,33</span><small class="up">+104,73 điểm (+1,5%)</small></div>
+<div class="k"><b>Nasdaq Composite (đóng cửa 18/12)</b><span class="v">24.888,18</span><small class="up">+468,00 điểm (+1,9%)</small></div>
+<div class="k"><b>STOXX Europe 600 (đóng cửa 17/12)</b><span class="v">636,55</span><small class="up">+1,2%; chưa có số đóng cửa 18/12</small></div>
+<div class="k"><b>Nikkei 225 (đóng cửa 18/12)</b><span class="v">60.482</span><small class="up">+716,4 điểm (+1,2%), theo Scotia Wealth Management</small></div>
+<div class="k"><b>Lợi suất Mỹ 10 năm (giữa phiên 18/12)</b><span class="v">4,987%</span><small class="up">+1,6 điểm cơ bản</small></div>
+<div class="k"><b>Chỉ số USD DXY (giữa phiên 18/12)</b><span class="v">106,28</span><small class="up">+0,24%</small></div>
+<div class="k"><b>Dầu Brent (giữa phiên 18/12)</b><span class="v">89,85</span><small class="up">USD/thùng, +0,21%</small></div>
+<div class="k"><b>Vàng giao ngay (giữa phiên 18/12)</b><span class="v">3.647,59</span><small class="dn">USD/ounce, −1,28%</small></div>
+</div>
 
-<h2>Sources</h2>
-<ul>
-<li><a href="https://www.youtube.com/@Shadowingfordummies/videos" target="_blank" rel="noopener">Shadowing for Dummies</a>: short clips of public figures, interviews and professional speech for pronunciation and rhythm.</li>
-<li><a href="https://www.youtube.com/@bbclearningenglish/videos" target="_blank" rel="noopener">BBC Learning English</a>: weekly lessons on vocabulary, grammar, idioms, phrasal verbs and 6 Minute English discussions.</li>
-</ul>
+<h2>Tin nổi bật</h2>
+<div class="tabs"><button class="on" data-t="finance">Tài chính</button><button data-t="business">Kinh doanh</button><button data-t="tech">Công nghệ</button><button data-t="policy">Chính sách</button></div>
+<div class="pane" id="finance">
+<div class="item"><span class="tag">Fed</span><h3>Fed tăng lãi suất 25 điểm cơ bản và báo hiệu thêm ít nhất hai lần tăng trong năm 2027</h3><p>Ngày 9/12, Ủy ban Thị trường Mở Liên bang (FOMC) nhất trí tăng lãi suất mục tiêu lên 4,00–4,25%, lần tăng thứ hai trong năm 2026. Dự báo trung vị cho lãi suất cuối năm 2027 là 4,6%, so với 4,1% hồi tháng 9, tức thêm hai lần tăng 25 điểm cơ bản; gần một nửa quan chức nghiêng về ba lần. Theo Reuters, thị trường hợp đồng tương lai hiện định giá khoảng 58 điểm cơ bản thắt chặt trong năm tới. Lãi suất USD cao kéo dài làm tăng áp lực lên tỷ giá và chi phí vốn của các nền kinh tế mở như Việt Nam.</p><a class="src" href="https://chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points" target="_blank" rel="noopener noreferrer">Nguồn: J.P. Morgan Wealth Management ↗</a></div>
+<div class="item"><span class="tag">ECB</span><h3>ECB tăng lãi suất lần thứ ba trong năm, đưa lãi suất tiền gửi lên 2,75%</h3><p>Ngày 17/12, Hội đồng Thống đốc ECB tăng ba lãi suất chủ chốt thêm 25 điểm cơ bản; lãi suất tiền gửi lên 2,75%, có hiệu lực từ 23/12. Trong tuyên bố chính sách tiền tệ, ECB cho rằng cú sốc năng lượng bắt đầu từ tháng 3 dai dẳng hơn dự kiến, lạm phát chung sẽ còn tăng trong những tháng tới rồi giảm rõ rệt trong năm 2027, còn tín dụng đắt hơn đang làm giảm cầu, nhất là đầu tư nhà ở. ECB không cam kết trước lộ trình lãi suất.</p><a class="src" href="https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/ComunicadosBCE/DecisionesPoliticaMonetaria/26/mps261217en.pdf" target="_blank" rel="noopener noreferrer">Nguồn: Ngân hàng Trung ương châu Âu (tuyên bố chính sách tiền tệ 17/12) ↗</a></div>
+<div class="item"><span class="tag">BoE</span><h3>Ngân hàng Anh bất ngờ giữ lãi suất 4% với tỷ lệ phiếu 5–4</h3><p>Ủy ban Chính sách Tiền tệ (MPC) hôm 17/12 giữ Lãi suất cơ bản ở 4%; bốn thành viên bỏ phiếu tăng lên 4,25%. Quyết định khiến nhiều nhà đầu tư bất ngờ vì phần lớn dự báo một đợt tăng; theo Reuters, ủy ban cho biết đợt tăng sớm nhất vào tháng 2 là khả dĩ và hợp đồng tương lai định giá khoảng 60% khả năng đó. Lạm phát CPI của Anh tháng 11 là 3,6%, không đổi so với tháng 10.</p><a class="src" href="https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026?type=content" target="_blank" rel="noopener noreferrer">Nguồn: Ngân hàng Anh (tóm tắt chính sách và biên bản MPC) ↗</a></div>
+<div class="item"><span class="tag">BoJ</span><h3>BoJ tăng lãi suất lên 1,50% lần thứ ba trong năm và báo hiệu còn tăng tiếp</h3><p>Ngày 18/12, Ngân hàng Nhật Bản (BoJ) tăng lãi suất 25 điểm cơ bản lên 1,50% với tỷ lệ phiếu 7–2, đúng kỳ vọng, và cho biết sẽ tiếp tục nâng lãi suất, dù Thống đốc Ueda không nêu thời điểm cụ thể. Theo Reuters, đồng yen lên 160,75 mỗi USD rồi thu hẹp mức tăng, còn khoảng 161,66; chỉ số USD đang trên đà chuỗi tuần tăng dài nhất hơn ba năm. Theo Scotia Wealth Management, đây là lần đầu sau 37 năm BoJ tăng lãi suất ba lần trong một năm.</p><a class="src" href="https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026" target="_blank" rel="noopener noreferrer">Nguồn: Newsquawk, Reuters, Scotia Wealth Management ↗</a></div>
+<div class="item"><span class="tag">Ổn định tài chính</span><h3>BIS: chi phí vay tăng làm chậm phát hành trái phiếu rủi ro cao và tín dụng tư nhân</h3><p>Báo cáo quý tháng 12 của Ngân hàng Thanh toán Quốc tế (BIS), công bố 7/12 và bao quát giai đoạn 4/9–27/11, cho thấy lạm phát quay lại ở các nền kinh tế phát triển và lợi suất trái phiếu dài hạn biến động mạnh. Phát hành trái phiếu đầu tư cấp độ cao về cơ bản vẫn trụ vững, nhưng phát hành trái phiếu lợi suất cao ở Mỹ, cho vay có đòn bẩy và các thương vụ tín dụng tư nhân giảm mạnh; chênh lệch lãi suất trái phiếu doanh nghiệp thị trường mới nổi nới rộng nhưng vẫn dưới mức lịch sử. Báo cáo có khung phân tích riêng về cách nhà đầu tư tín dụng phân biệt các bên vay AI.</p><a class="src" href="https://www.bis.org/publications/qr-202612/rising-financing-costs-bite-markets" target="_blank" rel="noopener noreferrer">Nguồn: Ngân hàng Thanh toán Quốc tế (BIS) ↗</a></div>
+</div>
+<div class="pane" id="business" hidden>
+<div class="item"><span class="tag">Dầu mỏ</span><h3>Giá dầu tăng khoảng 3% khi Iran tấn công ít nhất tám tàu chở dầu trong 24 giờ</h3><p>Ngày 17/12, Brent tăng 3,14 USD (3,64%) lên 89,32 USD/thùng và WTI tăng 3,09 USD (3,94%) lên 81,43 USD/thùng, nối đà tăng khoảng 3% hôm trước sau khi chạm đáy bốn tháng. Theo các nguồn an ninh hàng hải mà Reuters trích dẫn, Iran đánh ít nhất tám tàu chở dầu trong 24 giờ, mức nhiều nhất trong một ngày kể từ khi cuộc chiến Mỹ–Israel với Iran bắt đầu hồi tháng 2. Giá dầu leo thang là biến số cho các kỳ điều hành xăng dầu trong nước sắp tới.</p><a class="src" href="https://live.euronext.com/en/financial-news/oil-prices-more-3-middle-east-tanker-attacks-fan-supply-concerns" target="_blank" rel="noopener noreferrer">Nguồn: Reuters (qua Euronext) ↗</a></div>
+<div class="item"><span class="tag">Bất động sản Mỹ</span><h3>Lợi nhuận Lennar giảm 97% khi lãi suất thế chấp cao làm thị trường nhà ở Mỹ chững lại</h3><p>Trong quý IV (kết thúc 30/11), nhà xây dựng Lennar báo lãi ròng 14 triệu USD, giảm 97% so với 490 triệu USD cùng kỳ; doanh thu 7,65 tỷ USD (giảm 18%), số nhà bàn giao 19.448 căn (giảm 16%) và đơn hàng mới giảm 20% còn 15.954 căn. Biên lợi nhuận gộp bán nhà còn 12,2% so với 17,0%. Công ty dự kiến chỉ bàn giao khoảng 70.000 căn trong năm tài chính 2027 (so với 77.670 căn năm 2026); cổ phiếu giảm 7,8% sau giờ giao dịch, cùng ngày chỉ số niềm tin của các nhà xây dựng xuống thấp nhất kể từ tháng 4/2012.</p><a class="src" href="https://stockanalysis.com/news/len-q4-fy2026-earnings-miss/" target="_blank" rel="noopener noreferrer">Nguồn: StockAnalysis (dẫn thông cáo của Lennar 16/12) ↗</a></div>
+<div class="item"><span class="tag">M&amp;A</span><h3>CGI chào mua Aubay của Pháp bằng tiền mặt, định giá hơn 1 tỷ euro</h3><p>Ngày 17/12, công ty tư vấn công nghệ Canada CGI và Aubay (Pháp) công bố thỏa thuận chào mua cổ phiếu Aubay giá 80 euro/cổ phiếu bằng tiền mặt, cao hơn 42,6% so với giá đóng cửa gần nhất; theo tính toán của Reuters, giá trị vượt 1 tỷ euro. Các cổ đông gồm nhà sáng lập và quản lý cấp cao, nắm hơn 44% vốn, đã cam kết bán cổ phiếu. Thương vụ dự kiến hoàn tất trong quý II/2027 và nâng đội ngũ tư vấn châu Âu của CGI lên hơn 52.000 người.</p><a class="src" href="https://live.euronext.com/en/financial-news/aubay-cgi-propose-merger-through-eur1-billion-tender-offer-aubay-shares" target="_blank" rel="noopener noreferrer">Nguồn: Reuters (qua Euronext) ↗</a></div>
+<div class="item"><span class="tag">Trung Quốc</span><h3>Sản xuất và tiêu dùng của Trung Quốc tháng 11 đều thấp hơn dự báo</h3><p>Số liệu công bố ngày 15/12 cho thấy sản lượng công nghiệp Trung Quốc tháng 11 tăng 4,6% so với cùng kỳ, thấp hơn mức 5,0% trong khảo sát của Reuters và mức 4,8% của tháng 10. Doanh số bán lẻ tăng 0,5% (dự báo 0,7%), còn đầu tư tài sản cố định 11 tháng đầu năm giảm 8,9%. Nhu cầu nội địa yếu của nền kinh tế lớn thứ hai thế giới đáng chú ý với các ngành xuất khẩu của Việt Nam phụ thuộc vào thị trường Trung Quốc.</p><a class="src" href="https://www.business-standard.com/world-news/china-s-industrial-output-growth-slows-to-4-6-in-nov-retail-sales-rise-126121500158_1.html" target="_blank" rel="noopener noreferrer">Nguồn: Reuters (qua Business Standard) ↗</a></div>
+<div class="item"><span class="tag">Hàng không</span><h3>Hãng Air Transat cảnh báo nghi ngờ đáng kể về khả năng hoạt động liên tục vì giá nhiên liệu bay</h3><p>Transat A.T. (Canada) báo lỗ 142,8 triệu CAD trong quý IV và 357,9 triệu CAD cả năm tài chính 2026, so với lãi 241,9 triệu CAD năm trước, năm tệ nhất kể từ 2021. Công ty nêu nghi ngờ đáng kể về khả năng tiếp tục hoạt động trong 12 tháng tới, chủ yếu do khủng hoảng năng lượng từ cuộc chiến Iran đẩy giá nhiên liệu bay tăng vọt. Đây là minh chứng về tác động của cú sốc dầu mỏ lên các hãng bay giải trí, nhạy cảm với giá vé và chi phí nhiên liệu.</p><a class="src" href="https://www.ctvnews.ca/business/article/transat-faces-existential-questions-about-its-future-as-fuel-crisis-collapses-profits/" target="_blank" rel="noopener noreferrer">Nguồn: The Canadian Press (qua CTV News) ↗</a></div>
+</div>
+<div class="pane" id="tech" hidden>
+<div class="item"><span class="tag">AI</span><h3>Cổ phiếu AI bật mạnh: Nvidia tăng 11,9% trong phiên S&amp;P 500 tăng 3,2% ngày 17/12</h3><p>Ngày 17/12, S&amp;P 500 tăng 3,2%, phiên tốt thứ hai trong năm, Nasdaq tăng 4,1% và Dow tăng 1.057 điểm; Nvidia tăng 11,9%, Oracle 6,8% và Jabil 7,2%. Nhóm cổ phiếu AI trước đó mất điểm vì lo ngại lãi suất cao làm chậm xây dựng trung tâm dữ liệu và quy định chặt hơn sau thắng lợi của đảng Dân chủ trong bầu cử giữa kỳ; Nvidia còn chịu thêm sức ép giải trình ở Quốc hội về chip bị chuyển sang Trung Quốc. Lợi suất trái phiếu Mỹ 10 năm cùng phiên tăng lên 4,99%.</p><a class="src" href="https://www.bnnbloomberg.ca/markets/2026/12/17/us-futures-poised-to-extend-rally-after-wall-street-posts-its-best-day-in-weeks/" target="_blank" rel="noopener noreferrer">Nguồn: The Associated Press (qua BNN Bloomberg) ↗</a></div>
+<div class="item"><span class="tag">Bán dẫn</span><h3>Micron có doanh thu quý tăng 366% nhưng cổ phiếu giảm vì lo ngại nhu cầu NAND</h3><p>Micron báo doanh thu quý tài chính I (kết thúc 3/12) đạt 63,61 tỷ USD, gấp hơn bốn lần cùng kỳ và vượt dự báo 62,16 tỷ USD; dự báo quý kế tiếp khoảng 68,0 tỷ USD (± 1,5 tỷ) so với mức 67,38 tỷ USD mà giới phân tích kỳ vọng. Theo Reuters, công ty cảnh báo áp lực từ kiểm soát xuất khẩu của Mỹ, nhu cầu yếu ở Trung Quốc và quy định chặt hơn với trung tâm dữ liệu; cổ phiếu giảm khoảng 5–7% sau giờ giao dịch dù đã tăng gần gấp ba trong năm.</p><a class="src" href="https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/" target="_blank" rel="noopener noreferrer">Nguồn: StockAnalysis (dẫn thông cáo của Micron 17/12), Reuters ↗</a></div>
+<div class="item"><span class="tag">Hạ tầng AI</span><h3>PIMCO: rủi ro năm 2027 là các trung tâm dữ liệu đã xây xong nhưng chưa thể cấp điện</h3><p>Phân tích của PIMCO cho rằng chi tiêu của Mỹ cho trung tâm dữ liệu, thiết bị tính toán và hạ tầng liên quan đã tăng gấp đôi trong năm 2026, góp phần bù đắp sự yếu đi của các lĩnh vực nhạy cảm với lãi suất. Rủi ro năm 2027 là những cơ sở đã hoàn thành nhưng chưa nhận được điện: ít nhất một dự án lớn đã tạm dừng xây dựng đầu tháng 12 để chờ nghiên cứu năng lượng, trong khi thị trường tín dụng đòi mức bù rủi ro cao hơn với trái phiếu của các hãng siêu quy mô. PIMCO cảnh báo vòng phản hồi giữa trễ tiến độ và chi phí vay, với tác động có thể lan sang sản xuất ở châu Á.</p><a class="src" href="https://www.pimco.com/lu/en/insights/ais-next-bottleneck-built-but-not-switched-on" target="_blank" rel="noopener noreferrer">Nguồn: PIMCO ↗</a></div>
+<div class="item"><span class="tag">UAV</span><h3>Lầu Năm Góc thử nghiệm bắn thật bảy hệ thống laser chống UAV giữa tháng 12</h3><p>Theo DroneXL, Bộ Chiến tranh Mỹ đã mời bảy đội phát triển laser năng lượng cao tham gia đợt đánh giá bắn thật chống UAV tại bãi thử Dugway vào giữa tháng 12. Bối cảnh: theo Reuters ngày 27/7, một quan chức Đơn vị Đổi mới Quốc phòng nói Mỹ vẫn ở giai đoạn đầu xây dựng ngành công nghiệp UAV nội địa, với sản lượng chỉ bằng một phần nhỏ của Ukraine, nước dự kiến sản xuất 6–7 triệu UAV nhỏ.</p><a class="src" href="https://dronexl.co/us-government/department-of-defense/" target="_blank" rel="noopener noreferrer">Nguồn: DroneXL, Reuters ↗</a></div>
+<div class="item"><span class="tag">Thị trường AI</span><h3>Anthropic (mã ANT) sẽ vào chỉ số Nasdaq-100 từ ngày 21/12</h3><p>Theo kết quả tái cơ cấu thường niên Nasdaq công bố ngày 11/12, Nasdaq-100 sẽ thêm Anthropic, General Motors, Hilton, Kimberly-Clark và Medline, có hiệu lực trước giờ mở cửa thứ Hai 21/12. Anthropic niêm yết trên Nasdaq ngày 19/11 và vào chỉ số theo cơ chế Fast Entry dành cho công ty mới niêm yết. Công khai lợi ích: Anthropic là công ty tạo ra Claude, trợ lý AI hỗ trợ biên soạn bản tin này.</p><a class="src" href="https://www.finanznachrichten.de/nachrichten-2026-12/70370714-nasdaq-inc-nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index-anthropic-pbc-general-motors-company-hilton-worldwide-holdings-inc-399.htm" target="_blank" rel="noopener noreferrer">Nguồn: Nasdaq (thông cáo qua GlobeNewswire) ↗</a></div>
+</div>
+<div class="pane" id="policy" hidden>
+<div class="item"><span class="tag">Kiểm soát xuất khẩu</span><h3>Bộ trưởng Thương mại Mỹ bị chất vấn lưỡng đảng về chip Nvidia lọt vào Trung Quốc</h3><p>Ngày 17/12, Bộ trưởng Howard Lutnick điều trần trước Ủy ban Ngân hàng Thượng viện về kiểm soát xuất khẩu, giữa cáo buộc chip AI tiên tiến của Nvidia đến được Trung Quốc do thực thi lỏng lẻo. Ông tỏ thái độ phản kháng, cho biết Bộ Thương mại đang soạn quy tắc buộc nhà sản xuất chip dùng phần mềm vô hiệu hóa chip nếu bị đưa sang Trung Quốc, và nói việc đàm phán với Bắc Kinh, gồm cả kiểm soát xuất khẩu, do Bộ trưởng Tài chính Bessent và Đại diện Thương mại Greer phụ trách. Theo NPR, CEO Jensen Huang từng từ chức tạm thời hồi tháng 11 và được phục chức sau 11 ngày khi Nhà Trắng can thiệp.</p><a class="src" href="https://www.opb.org/article/2026/12/17/5-takeaways-from-commerce-secretary-lutnicks-senate-testimony/" target="_blank" rel="noopener noreferrer">Nguồn: NPR (qua OPB) ↗</a></div>
+<div class="item"><span class="tag">Thương mại</span><h3>G20 thông qua Tuyên bố Doral dù Brazil từ chối; hưu chiến thương mại Mỹ–Trung chưa được gia hạn</h3><p>Hội nghị G20 tại Doral, Florida, kết thúc ngày 15/12 với Tuyên bố Doral được 19 trong 21 thành viên và 17 nước khách mời ủng hộ; Brazil từ chối, còn Nam Phi không được mời. Bữa tối riêng giữa Tổng thống Trump và Chủ tịch Tập Cận Bình kết thúc mà không có thông báo gia hạn thỏa thuận hưu chiến thuế quan hết hạn ngày 10/1/2027. Theo Reuters, các nhà xuất khẩu, thị trường và chính phủ chỉ còn chưa đầy bốn tuần để biết hai nước có gia hạn hay không.</p><a class="src" href="https://www.latintimes.com/g20-summit-brazil-rejects-doral-declaration-trump-xi-truce-602874" target="_blank" rel="noopener noreferrer">Nguồn: Reuters (qua Latin Times) ↗</a></div>
+<div class="item"><span class="tag">Việt Nam–Mỹ</span><h3>Việt Nam và Mỹ ký tuyên bố chung kết thúc đàm phán thương mại, mức thuế cuối cùng áp lên hàng Việt vẫn chưa rõ</h3><p>Ngày 14/12 bên lề G20 tại Doral, hai nước ký tuyên bố chung về cơ bản kết thúc đàm phán thỏa thuận thương mại. Theo Nhà Trắng, Việt Nam sẽ xóa thuế với gần như toàn bộ hàng xuất khẩu của Mỹ và gỡ các rào cản phi thuế quan với xe cộ, thiết bị y tế, thịt, dược phẩm và năng lượng. Giới doanh nghiệp Việt Nam đón nhận thận trọng vì mức thuế Mỹ áp lên hàng Việt chưa được công bố; Mỹ chiếm khoảng một phần ba kim ngạch xuất khẩu và tỷ lệ xuất khẩu trên GDP của Việt Nam đạt 98,2% năm 2025, theo Ngân hàng Thế giới.</p><a class="src" href="https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/16/vietnam-has-a-us-trade-deal-and-a-trump-tower-what-does-it-mean-for-vietnam" target="_blank" rel="noopener noreferrer">Nguồn: The Straits Times (qua The Star) ↗</a></div>
+<div class="item"><span class="tag">Thương mại</span><h3>Ấn Độ và Mỹ chốt thỏa thuận thương mại tạm thời với mức thuế dự kiến 17%</h3><p>Bộ trưởng Thương mại Ấn Độ Piyush Goyal và Đại diện Thương mại Mỹ Jamieson Greer ký tuyên bố chung ngày 14/12 xác nhận cơ bản kết thúc đàm phán thỏa thuận tạm thời, bước đầu của hiệp định rộng hơn nhằm nâng gấp đôi thương mại hai chiều lên 500 tỷ USD vào năm 2030. Mức thuế 17% dự kiến cho hàng Ấn Độ được cho là tạo lợi thế so với đối thủ ở Trung Quốc, Việt Nam và Bangladesh, trong khi Ấn Độ giữ nguyên bảo hộ với các mặt hàng nông sản và sữa nhạy cảm.</p><a class="src" href="https://www.business-standard.com/economy/news/india-us-interim-trade-deal-17-percent-tariff-indian-exports-benefits-modi-trump-dairy-pharma-126121500110_1.html" target="_blank" rel="noopener noreferrer">Nguồn: Business Standard ↗</a></div>
+<div class="item"><span class="tag">Quản lý AI</span><h3>Các bang Mỹ siết quản lý lưới điện và dự án trung tâm dữ liệu sau làn sóng thắng cử của đảng Dân chủ</h3><p>Theo Financial News (Hàn Quốc) ngày 12/12, một số dự án trung tâm dữ liệu đã dừng xây dựng vì khó khăn tài chính, trong khi giám sát cấp bang với việc đấu nối lưới điện đang tăng lên. Ở Texas, Rowan Digital Infrastructure dừng dự án 400 megawatt sau cuộc kiểm toán thứ tự ưu tiên lưới điện của ERCOT; ứng viên Dân chủ Gina Hinojosa, người kêu gọi quản lý chặt hơn, đã thắng cuộc đua thống đốc bang này. Nhà phân tích Wells Fargo Jerry Revich cảnh báo rủi ro tín dụng đang chuyển thành trễ tiến độ dự án.</p><a class="src" href="https://en.fnnews.com/news/202612120520023227" target="_blank" rel="noopener noreferrer">Nguồn: Financial News (Hàn Quốc) ↗</a></div>
+</div>
+
+<h2>Lịch sự kiện sắp tới</h2>
+<div class="ev"><span class="d">21/12</span><span>Tái cơ cấu Nasdaq-100 có hiệu lực trước giờ mở cửa: thêm Anthropic, General Motors, Hilton, Kimberly-Clark, Medline (công khai lợi ích: Anthropic là công ty tạo ra Claude).</span></div>
+<div class="ev"><span class="d">24/12</span><span>Kỳ điều hành giá xăng dầu tiếp theo của liên Bộ Công Thương – Tài chính, thường vào chiều thứ Năm (ngày cần xác nhận).</span></div>
+<div class="ev"><span class="d">25/12</span><span>Giáng sinh: thị trường chứng khoán Mỹ và nhiều thị trường châu Âu nghỉ giao dịch (ngày cần đối chiếu lịch từng sở giao dịch).</span></div>
+<div class="ev"><span class="d">31/12</span><span>Hết thời hạn áp dụng Nghị quyết 43/2026/NQ-CP về thuế nhập khẩu ưu đãi, thuế bảo vệ môi trường và thuế giá trị gia tăng đối với xăng dầu (Bộ Công Thương).</span></div>
+
+<div class="note">Số liệu thị trường thế giới lấy từ Reuters, The Associated Press và Scotia Wealth Management (Nikkei); lợi suất, chỉ số USD, Brent, vàng là số giữa phiên 18/12 (Reuters), STOXX Europe 600 là số đóng cửa 17/12. Số liệu trong nước chỉ lấy từ cơ quan nhà nước: giá xăng dầu là kỳ điều hành 10/12 trên moit.gov.vn. VN-Index, giá vàng SJC và tỷ giá trung tâm chưa lấy được từ nguồn chính thức nên không đưa vào; giá xăng dầu kỳ 17/12 cũng chưa xác nhận từ nguồn chính thức. Tin về Anthropic có công khai lợi ích như nêu trong mục Công nghệ. Đây không phải lời khuyên đầu tư.</div>
 </main>
 <script>
-const S="https://www.youtube.com/@Shadowingfordummies/search?query=",B="https://www.youtube.com/@bbclearningenglish/search?query=";
-const M=[
-{t:"Foundations",f:"Find and fix the errors you repeat: tenses, articles, prepositions, sounds.",s:["Shadow one clip 3 times a week","Record 60 seconds, listen back, mark errors"],w:["One 120-word paragraph a week","Start an error log: wrong line, right line"],
- a:[["Shadowing for Dummies","a slow, clear speaker",S+"interview"],["BBC Learning English","pronunciation lessons",B+"pronunciation"]],
- m:"Baseline recording and baseline paragraph saved. 30 entries in your error log."},
-{t:"Phrases",f:"Grow vocabulary in chunks: collocations, linking words, softeners.",s:["Retell one clip in 2 minutes","Use it seems, arguably, to some extent"],w:["Short work email, 120 words","Summarise an article in 100 words"],
- a:[["BBC Learning English","6 Minute English, one episode a week: keep 10 phrases",B+"6+minute+english"],["Shadowing for Dummies","business and professional speakers",S+"business"]],
- m:"150 new phrases used actively. A 2-minute retell with no more than 3 stops."},
-{t:"Arguments",f:"Give opinions with structure: claim, evidence, impact.",s:["3-minute talk: claim, evidence, impact","Answer an unexpected question in 10 seconds"],w:["250-word opinion paragraph","Rewrite last month's draft after feedback"],
- a:[["BBC Learning English","6 Minute English debates: note both sides, then give yours",B+"6+minute+english"],["Shadowing for Dummies","politicians and interviews: copy how answers are built",S+"politician"]],
- m:"One 3-minute talk and one 250-word opinion piece, both clearly organised."},
-{t:"Flexibility",f:"Say one idea in different ways and change register.",s:["Paraphrase before you respond","Agree and disagree politely in a 15-minute discussion"],w:["350–400 word essay","One page summary of a long report"],
- a:[["BBC Learning English","idioms and phrasal verbs for informal speech",B+"phrasal+verbs"],["Shadowing for Dummies","TV hosts (casual) vs politicians (formal)",S+"TV+host"]],
- m:"The same content written in a formal and an informal version."},
-{t:"Professional voice",f:"Use English in your own field: briefings, presentations, memos.",s:["5-minute presentation with Q&A","Mock interview"],w:["500-word memo or short report","One public post in your field"],
- a:[["BBC Learning English","business English lessons",B+"business+english"],["Shadowing for Dummies","professional speakers and business English",S+"business+english"]],
- m:"A recorded 5-minute presentation and a finished 500-word memo."},
-{t:"Integration",f:"Measure progress against month one and plan how to keep going.",s:["15-minute mock interview","10 minutes of free speaking on any topic"],w:["600-word essay in 45 minutes","Edit and post a final piece"],
- a:[["Shadowing for Dummies","re-shadow your month 1 clip and compare recordings",S+"interview"],["BBC Learning English","a 6 Minute English episode you have not seen",B+"6+minute+english"]],
- m:"Final assessment compared with your baseline, plus a plan for the next six months."}];
-const tabs=document.getElementById("tabs"),panel=document.getElementById("panel");
-const li=a=>a.map(x=>"<li>"+x+"</li>").join("");
-function show(i){
- [...tabs.children].forEach((b,j)=>b.setAttribute("aria-selected",j===i));
- const d=M[i];
- panel.innerHTML='<h3>Month '+(i+1)+': '+d.t+'</h3><p>'+d.f+'</p><div class="cols"><div><h4>Speaking</h4><ul>'+li(d.s)+'</ul></div><div><h4>Writing</h4><ul>'+li(d.w)+'</ul></div></div><div class="mat"><h4>Materials</h4><ul>'+d.a.map(x=>'<li><a href="'+x[2]+'" target="_blank" rel="noopener">'+x[0]+'</a>: '+x[1]+'</li>').join("")+'</ul></div><div class="ms"><strong>Month-end check:</strong> '+d.m+'</div>';
+document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){
+document.querySelectorAll('.tabs button').forEach(function(x){x.classList.toggle('on',x===b)});
+document.querySelectorAll('.pane').forEach(function(p){p.hidden=p.id!==b.dataset.t;});});});
+</script><script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("./sw.js").catch(function(){});});}</script>
+<script>
+(function(){
+var inst=document.getElementById('inst'),help=document.getElementById('ins-help'),dp=null;
+var standalone=window.matchMedia('(display-mode: standalone)').matches||window.navigator.standalone===true;
+if(standalone){inst.hidden=true;return;}
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;});
+window.addEventListener('appinstalled',function(){inst.hidden=true;help.hidden=true;});
+function show(t,steps){
+help.innerHTML='<span class="x" id="ins-x">\u2715</span><b>'+t+'</b><ol>'+steps.map(function(x){return '<li>'+x+'</li>';}).join('')+'</ol>';
+help.hidden=false;document.getElementById('ins-x').onclick=function(){help.hidden=true;};
 }
-M.forEach((d,i)=>{const b=document.createElement("button");b.setAttribute("role","tab");b.textContent="Month "+(i+1);b.onclick=()=>show(i);tabs.appendChild(b)});
-show(0);
-const E="https://www.youtube-nocookie.com/embed/",Q="?autoplay=1&rel=0&playsinline=1";
-const P={intro:E+"k1g6vak0Xfk?start=330&rel=0&playsinline=1&autoplay=1",sd:E+"videoseries?list=UU6WOeD2r3k0DzSWn4CKhNYg&autoplay=1&rel=0&playsinline=1",bbc:E+"videoseries?list=UUHaHD477h-FeBbVh9Sh7syA&autoplay=1&rel=0&playsinline=1"};
-const T={intro:"Introduction",sd:"Shadowing for Dummies",bbc:"BBC Learning English"};
-const src=document.getElementById("src"),pl=document.getElementById("player");
-src.onclick=e=>{const b=e.target.closest("button");if(!b)return;const k=b.dataset.k;
- [...src.children].forEach(x=>x.setAttribute("aria-pressed",x===b));
- pl.innerHTML="";const f=document.createElement("iframe");f.src=P[k];f.title=T[k];f.allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen";f.referrerPolicy="strict-origin-when-cross-origin";f.allowFullscreen=true;pl.appendChild(f)};
+document.getElementById('b-ios').onclick=function(){
+show('Cài đặt trên iPhone / iPad',['Mở trang này bằng <b>Safari</b> (không dùng trình duyệt trong ứng dụng khác).','Chạm nút <b>Chia sẻ</b> (hình vuông có mũi tên lên) ở thanh dưới.','Cuộn xuống và chọn <b>Thêm vào Màn hình chính</b>.','Chạm <b>Thêm</b> ở góc trên bên phải.']);
+};
+document.getElementById('b-and').onclick=function(){
+if(dp){dp.prompt();dp.userChoice.then(function(){dp=null;});return;}
+show('Cài đặt trên Android',['Mở trang này bằng <b>Chrome</b>.','Chạm menu ba chấm \u22ee ở góc trên bên phải.','Chọn <b>Cài đặt ứng dụng</b> (hoặc <b>Thêm vào màn hình chính</b>).','Chạm <b>Cài đặt</b> để xác nhận.']);
+};
+})();
 </script>
-</body>
-</html>
+</body></html>
